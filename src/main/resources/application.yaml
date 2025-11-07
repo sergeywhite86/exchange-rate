@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: exchange-rate-app
+
+app:
+  cbr:
+    xml-api-url: "https://www.cbr.ru/scripts"
+
